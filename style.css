@@ -9,6 +9,7 @@ section{padding:88px 0}
 h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
 h1{font-size:clamp(2.4rem,6vw,4.2rem)}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px}h3{font-size:1.2rem;margin-bottom:8px}
 em{font-style:normal;color:var(--acc)}
+.ico i{font-size:1.6rem;color:var(--acc2)}
 .eyebrow{display:inline-block;color:var(--acc2);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
 .lead{color:var(--mute);font-size:1.1rem;max-width:620px}
 .head{margin-bottom:44px}
