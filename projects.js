@@ -4,7 +4,7 @@
 var PROJECTS={
 robotics:[
 {icon:"🔔",title:"Jingle Bells Buzzer",badge:"Arduino",desc:"An Arduino project that plays Jingle Bells on a buzzer while an RGB LED lights up.",tags:["Arduino","Buzzer","RGB LED"],video:"",code:""},
-{icon:"🎄",title:"Christmas Light Sequence",badge:"Arduino",desc:"Pairs of coloured LEDs driven from Arduino digital pins, running a range of fun blink patterns.",tags:["Arduino","LEDs","Breadboard"],video:"",code:""}
+{icon:"🎄",title:"Christmas Light Sequence",badge:"Arduino",desc:"Pairs of coloured LEDs driven from Arduino digital pins, running a range of fun blink patterns.",tags:["Arduino","LEDs","Breadboard"],video:"https://vm.tiktok.com/ZSGwwXYm9/",code:"https://github.com/kadconstruction/CHRISTMAS-LIGHT-KAD-ROBOTICS-.git"}
 ],
 web:[
 {icon:"🏨",title:"Belron Hotel Apartments",badge:"Demo",desc:"A premium navy-and-gold hotel website with apartments, gallery, special offers and an enquiry form.",tags:["React","TypeScript","Tailwind"],url:"",code:""},
@@ -12,7 +12,6 @@ web:[
 {icon:"🧴",title:"VMJ Scents",badge:"Website",desc:"A purple-and-gold website for a perfume and fragrance seller.",tags:["Responsive","Branding"],url:"",code:""},
 {icon:"🍔",title:"Belloni's Place Eatery",badge:"Demo",desc:"A restaurant website with menu, table reservations, online ordering and a photo gallery.",tags:["Menu","Reservations","Ordering"],url:"",code:""},
 {icon:"📝",title:"CBT Exam Prep Platform",badge:"Platform",desc:"A student portal for practice exams, plus a separate admin portal, with subscription activation by validation PIN.",tags:["Student portal","Admin portal"],url:"",code:""},
-{icon:"🤖",title:"KAD BOT",badge:"AI tool",desc:"An AI website-builder that turns a prompt and images into a complete website.",tags:["AI","Website builder"],url:"",code:""}
 ]};
 (function(){
 function btn(href,label,primary){
